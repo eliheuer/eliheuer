@@ -1,4 +1,4 @@
-Eli is a software/design engineer from the Pacific Northwest. He is currently working on [Bezy](https://bezy.org), A next-generation, cross-platform, free & open-source font editor for global scripts written in Rust and the Bevy game engine.
+Eli is a software/design engineer from the Pacific Northwest.
 
 <!--
 ## 🔤 What I Do
